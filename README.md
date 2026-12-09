@@ -4,6 +4,8 @@ A cinematic 3D spiral image gallery hero built with **Three.js**, **GLSL shaders
 
 <img width="1512" height="862" alt="preview" src="https://github.com/user-attachments/assets/f6ce474f-499b-4e4a-ba31-1de6adc556d2" />
 
+▶ **Video (Turkish):** [building this gallery with Claude](https://youtu.be/JfmAm3sxCSc)
+
 
 ## Features
 
