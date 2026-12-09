@@ -35,3 +35,7 @@ cd 3D-threejs-spiral-gallery
 npm install
 npm run dev
 
+
+## License
+
+Code is released under the [MIT License](LICENSE). The images, 3D models and fonts in `public/` are not covered by it and belong to their respective owners.
